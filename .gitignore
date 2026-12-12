@@ -1,0 +1,12 @@
+# RouterOS backupi mogu sadržavati lozinke
+*.backup
+
+# Ključevi i certifikati
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Lokalne tajne
+.env
+secrets*
