@@ -1,0 +1,6 @@
+# MikroTik kao RADIUS klijent (NAS)
+client mikrotik-pppoe {
+    ipaddr = 192.0.2.1
+    secret = PROMIJENI
+    shortname = mikrotik-pppoe
+}

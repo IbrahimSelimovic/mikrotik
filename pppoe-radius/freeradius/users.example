@@ -1,0 +1,6 @@
+# Mikrotik-Rate-Limit je rx/tx iz ugla rutera: upload/download korisnika.
+# Primjer: 20 Mbps upload, 100 Mbps download.
+korisnik1   Cleartext-Password := "PROMIJENI"
+            Service-Type = Framed-User,
+            Framed-Protocol = PPP,
+            Mikrotik-Rate-Limit = "20M/100M"
