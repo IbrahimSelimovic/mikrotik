@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Real router exports and reports reveal a network: never publish them.
+/reports/
+*.rsc
+!/examples/*.rsc
